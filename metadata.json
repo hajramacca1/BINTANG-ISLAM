@@ -1,0 +1,6 @@
+{
+  "name": "Jejak Bintang Islam",
+  "description": "Game edukasi agama Islam interaktif 7 level dan simulasi pahala harian untuk anak SD usia 8–10 tahun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
